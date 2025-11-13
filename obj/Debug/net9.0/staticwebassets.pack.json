@@ -1,0 +1,577 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\bin\\Debug\\net9.0\\wwwroot\\_framework\\blazor.webassembly.js",
+      "PackagePath": "staticwebassets\\_framework\\blazor.webassembly.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\obj\\Debug\\net9.0\\scopedcss\\bundle\\QueueeEndoClinicWeb.styles.css",
+      "PackagePath": "staticwebassets\\QueueeEndoClinicWeb.styles.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\audio.js",
+      "PackagePath": "staticwebassets\\audio.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\audio2.js",
+      "PackagePath": "staticwebassets\\audio2.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\audioHelper.js",
+      "PackagePath": "staticwebassets\\audioHelper.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\app.css",
+      "PackagePath": "staticwebassets\\css\\app.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\fonts\\NotoSans-Regular.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\NotoSans-Regular.ttf"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\fonts\\THSarabunNew BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\THSarabunNew BoldItalic.ttf"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\fonts\\THSarabunNew Italic.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\THSarabunNew Italic.ttf"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\fonts\\THSarabunNew-Bold.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\THSarabunNew-Bold.ttf"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\fonts\\THSarabunNew.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\THSarabunNew.ttf"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\images\\1.jpg",
+      "PackagePath": "staticwebassets\\css\\images\\1.jpg"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\images\\2.jpg",
+      "PackagePath": "staticwebassets\\css\\images\\2.jpg"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\images\\3.jpg",
+      "PackagePath": "staticwebassets\\css\\images\\3.jpg"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\images\\GarudaEmblem.png",
+      "PackagePath": "staticwebassets\\css\\images\\GarudaEmblem.png"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\images\\logoprolab.jpg",
+      "PackagePath": "staticwebassets\\css\\images\\logoprolab.jpg"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\images\\smskh.jpg",
+      "PackagePath": "staticwebassets\\css\\images\\smskh.jpg"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\images\\smskhnew.jpg",
+      "PackagePath": "staticwebassets\\css\\images\\smskhnew.jpg"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\img\\cat.png",
+      "PackagePath": "staticwebassets\\css\\img\\cat.png"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\img\\chicken.png",
+      "PackagePath": "staticwebassets\\css\\img\\chicken.png"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\img\\cow.png",
+      "PackagePath": "staticwebassets\\css\\img\\cow.png"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\img\\dog.png",
+      "PackagePath": "staticwebassets\\css\\img\\dog.png"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\img\\donkey.png",
+      "PackagePath": "staticwebassets\\css\\img\\donkey.png"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\img\\horse.png",
+      "PackagePath": "staticwebassets\\css\\img\\horse.png"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\img\\pig.png",
+      "PackagePath": "staticwebassets\\css\\img\\pig.png"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\img\\rooster.png",
+      "PackagePath": "staticwebassets\\css\\img\\rooster.png"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\img\\sheep.png",
+      "PackagePath": "staticwebassets\\css\\img\\sheep.png"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\BlazorQuill.js",
+      "PackagePath": "staticwebassets\\css\\js\\BlazorQuill.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\audioplayer.js",
+      "PackagePath": "staticwebassets\\css\\js\\audioplayer.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\barcode.js",
+      "PackagePath": "staticwebassets\\css\\js\\barcode.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\canvasHelper.js",
+      "PackagePath": "staticwebassets\\css\\js\\canvasHelper.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\console.js",
+      "PackagePath": "staticwebassets\\css\\js\\console.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\drawingCanvas.js",
+      "PackagePath": "staticwebassets\\css\\js\\drawingCanvas.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\eraser.js",
+      "PackagePath": "staticwebassets\\css\\js\\eraser.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\menuToggle.js",
+      "PackagePath": "staticwebassets\\css\\js\\menuToggle.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\print.js",
+      "PackagePath": "staticwebassets\\css\\js\\print.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\printsilent.js",
+      "PackagePath": "staticwebassets\\css\\js\\printsilent.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\qrprompt.js",
+      "PackagePath": "staticwebassets\\css\\js\\qrprompt.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\queueSignalR.js",
+      "PackagePath": "staticwebassets\\css\\js\\queueSignalR.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\rtfConvert.js",
+      "PackagePath": "staticwebassets\\css\\js\\rtfConvert.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\signaturePad.js",
+      "PackagePath": "staticwebassets\\css\\js\\signaturePad.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\site.js",
+      "PackagePath": "staticwebassets\\css\\js\\site.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\sortable-wrapper.js",
+      "PackagePath": "staticwebassets\\css\\js\\sortable-wrapper.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\usb.js",
+      "PackagePath": "staticwebassets\\css\\js\\usb.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\js\\youtubeplayer.js",
+      "PackagePath": "staticwebassets\\css\\js\\youtubeplayer.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\css\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\css\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\icon-192.png",
+      "PackagePath": "staticwebassets\\icon-192.png"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\qqq.png",
+      "PackagePath": "staticwebassets\\qqq.png"
+    },
+    {
+      "Id": "D:\\QueueeEndoClinicWeb\\wwwroot\\sample-data\\weather.json",
+      "PackagePath": "staticwebassets\\sample-data\\weather.json"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.QueueeEndoClinicWeb.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.QueueeEndoClinicWeb.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.QueueeEndoClinicWeb.props",
+      "PackagePath": "build\\QueueeEndoClinicWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.QueueeEndoClinicWeb.props",
+      "PackagePath": "buildMultiTargeting\\QueueeEndoClinicWeb.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.QueueeEndoClinicWeb.props",
+      "PackagePath": "buildTransitive\\QueueeEndoClinicWeb.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
